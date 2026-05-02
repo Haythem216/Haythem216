@@ -1,6 +1,6 @@
 ## Hi, I'm Haythem
 
-Computer Science student at **Lewis-Clark State College** (Math minor, **May 2027**). I like **low-level and systems work** (C/C++, Linux, sockets, threads) and **application layers** in **Python** and the **web** (HTML, CSS, JavaScript).
+I am a Computer Science student at Lewis-Clark State College minoring in Mathematics. I will be graduating May 2027. I enjoy low-level and system work (C/C++, Linux, sockets, threads), application layer programming (Python) and web design and development (HTML, CSS, JavaScript).
 
 **Contact:** [hbaccar5208@students.lcstate.edu](mailto:hbaccar5208@students.lcstate.edu]) · Lewiston, ID
 
